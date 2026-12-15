@@ -81,10 +81,16 @@ O desenvolvimento deste projeto permitiu aprofundar conhecimentos sobre a person
 
 ## Evidências e Testes
 
-O agente foi testado com um exemplo de banco de dados SQL contendo uma vulnerabilidade intencional relacionada ao armazenamento inseguro de senhas.
+As imagens abaixo demonstram o comportamento do agente durante os testes de análise de vulnerabilidades.
 
-Durante o teste, o agente identificou o problema, explicou o risco e apresentou uma recomendação de correção.
+As evidências incluem:
 
+1. Código utilizado para testar a identificação de vulnerabilidades SQL;
+2. Explicação das vulnerabilidades identificadas pelo agente;
+3. Perguntas realizadas para compreender melhor o contexto;
+4. Principais pontos de correção recomendados.
+
+As imagens demonstram etapas do processo de análise e orientação realizado pelo agente.
 ## Autor
 
 Projeto desenvolvido como desafio educacional da DIO.
