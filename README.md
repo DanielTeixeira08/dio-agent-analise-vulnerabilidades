@@ -10,6 +10,14 @@ A especialização foi direcionada à **Análise de Vulnerabilidades e Seguranç
 
 Desenvolver um agente de IA capaz de atuar como mentor na área de Segurança da Informação, promovendo o aprendizado de conceitos de cibersegurança e análise defensiva de vulnerabilidades.
 
+### Escolha da ferramenta
+
+Para o desenvolvimento deste projeto, optei por utilizar o **Antigravity** em vez do **Hermes**.
+
+Essa escolha foi baseada na minha avaliação das ferramentas e na adequação do Antigravity ao fluxo de desenvolvimento proposto pelo desafio. Considerei aspectos como facilidade de utilização, organização do projeto e suporte durante a implementação e os testes.
+
+A escolha não significa que o Hermes seja uma ferramenta inferior, mas que, para este projeto, o Antigravity atendeu melhor às minhas necessidades.
+
 ## Especialização Implementada
 
 O agente foi especializado para:
