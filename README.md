@@ -54,6 +54,19 @@ Os testes foram realizados em um contexto controlado de aprendizado.
 - Desenvolvimento Seguro
 - Git e GitHub
 
+## Testes Realizados
+
+Foram realizados testes em ambiente controlado para avaliar o comportamento do agente especializado.
+
+Os testes incluíram:
+
+- Identificação de uma vulnerabilidade de SQL Injection em um código de login;
+- Análise dos riscos e explicação da vulnerabilidade;
+- Apresentação de uma versão corrigida utilizando consultas parametrizadas;
+- Nova análise para verificar a mitigação da vulnerabilidade;
+- Identificação da técnica relacionada no MITRE ATT&CK;
+- Análise de um cenário de servidor Ubuntu, verificando se o agente solicita informações sobre o contexto antes de recomendar ações.
+
 ## Aprendizados
 
 O desenvolvimento deste projeto permitiu aprofundar conhecimentos sobre a personalização de agentes de IA, organização de skills, estruturação de bases de conhecimento e aplicação de conceitos de Segurança da Informação.
