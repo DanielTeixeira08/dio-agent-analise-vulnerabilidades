@@ -50,6 +50,20 @@ Os testes foram realizados em um contexto controlado de aprendizado.
 
 O desenvolvimento deste projeto permitiu aprofundar conhecimentos sobre a personalização de agentes de IA, organização de skills, estruturação de bases de conhecimento e aplicação de conceitos de Segurança da Informação.
 
+## Melhorias Implementadas
+
+- Especialização do agente em Análise de Vulnerabilidades e Segurança da Informação.
+- Inclusão de uma base de conhecimento sobre Cibersegurança e desenvolvimento seguro.
+- Atualização da persona para atuar como mentor de Segurança da Informação.
+- Otimização das respostas para torná-las mais objetivas, claras e didáticas.
+- Orientação para identificar vulnerabilidades, avaliar riscos e recomendar correções.
+
+## Evidências e Testes
+
+O agente foi testado com um exemplo de banco de dados SQL contendo uma vulnerabilidade intencional relacionada ao armazenamento inseguro de senhas.
+
+Durante o teste, o agente identificou o problema, explicou o risco e apresentou uma recomendação de correção.
+
 ## Autor
 
 Projeto desenvolvido como desafio educacional da DIO.
